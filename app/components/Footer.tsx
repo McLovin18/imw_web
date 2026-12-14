@@ -260,15 +260,17 @@ const Footer: React.FC = () => {
                 <span className={styles.ftBadgeDot} />
                 Envíos a todo el país
               </div>
-              <a
-                href={DEV_INSTAGRAM_URL}
-                target="_blank"
-                rel="noreferrer"
-                className={styles.ftDevLink}
-                onClick={track}
-              >
-                Desarrollado por Héctor Cobeña
-              </a>
+                <a
+                  itemProp="url"
+                  href="https://nexel-ec.vercel.app/proyectos/pagina-web-imwec"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className={styles.devLink}
+                  title="Caso de éxito: Tienda virtual IMW desarrollada por Nexel"
+                  onClick={track}
+                >
+              Desarrollado por Nexel
+            </a>
             </div>
           </div>
         </div>
